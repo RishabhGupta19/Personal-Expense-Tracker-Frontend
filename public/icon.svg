@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Paisa">
+  <rect width="512" height="512" rx="96" fill="#0f766e"/>
+  <g stroke="#ffffff" stroke-width="20" stroke-linecap="round" fill="none">
+    <path d="M287 112v336"/>
+    <path d="M164 148h176"/>
+    <path d="M164 220h176"/>
+    <path d="M368 148 174 318"/>
+    <path d="M143 448h250"/>
+  </g>
+</svg>
